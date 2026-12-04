@@ -499,3 +499,38 @@ section{ position:relative; }
 .nearby-links{ display:flex; flex-wrap:wrap; gap:12px 28px; font-size:1.05rem; }
 .nearby-links a{ color:var(--navy); font-weight:600; border-bottom:2px solid var(--orange); padding-bottom:2px; }
 .nearby-links a:hover{ color:var(--orange); }
+
+/* ---------- Recommended Lenders ---------- */
+.lender-list{ display:grid; gap:40px; }
+.lender-card{
+  display:grid; grid-template-columns:240px 1fr; gap:clamp(28px,5vw,64px);
+  background:var(--white); border:1px solid var(--stone-light); border-top:3px solid var(--navy);
+  padding:clamp(28px,4vw,48px);
+}
+.lender-side{ display:flex; flex-direction:column; align-items:center; gap:24px; }
+.lender-photo{ width:200px; height:200px; border-radius:50%; object-fit:cover; border:1px solid var(--navy); padding:6px; background:var(--white); }
+.lender-actions{ display:flex; flex-direction:column; gap:12px; width:100%; }
+.lender-actions .btn{ justify-content:center; text-align:center; width:100%; }
+.lender-body .kicker{ display:block; font-size:0.78rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--orange); font-weight:600; margin-bottom:8px; }
+.lender-body h2{ font-size:clamp(1.9rem,3vw,2.4rem); line-height:1.1; }
+.lender-role{ color:var(--stone); font-weight:500; margin:6px 0 22px; }
+.lender-body > p{ margin-bottom:14px; max-width:62ch; }
+.lender-facts{ list-style:none; padding:0; margin:26px 0; display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.lender-facts li{ background:var(--paper); border-left:3px solid var(--orange); padding:14px 16px; font-size:0.9rem; color:var(--stone); }
+.lender-facts strong{ display:block; color:var(--navy); font-size:1rem; margin-bottom:2px; }
+.lender-contact{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; padding-top:24px; border-top:1px solid var(--paper-dim); font-size:0.93rem; }
+.lender-contact h5{ font-family:var(--sans); font-size:0.75rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--stone); margin-bottom:8px; }
+.lender-contact a{ display:block; color:var(--navy); margin-bottom:4px; word-break:break-word; }
+.lender-contact a:hover{ color:var(--orange); }
+.lender-contact span{ color:var(--stone); font-size:0.85rem; }
+.lender-note{ margin-top:28px; color:var(--stone); font-size:0.9rem; }
+.home-lender-strip{ background:var(--navy); color:var(--white); font-size:0.92rem; }
+.home-lender-strip .wrap{ display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; padding-top:12px; padding-bottom:12px; text-align:center; }
+.home-lender-strip a{ color:var(--white); font-weight:600; border-bottom:1px solid var(--orange); }
+.home-lender-strip a:hover{ color:var(--orange-dim); }
+@media (max-width: 860px){
+  .lender-card{ grid-template-columns:1fr; }
+  .lender-facts, .lender-contact{ grid-template-columns:1fr; }
+  .lender-actions{ max-width:320px; }
+}
+@media (min-width: 881px) and (max-width: 1180px){ .nav-links{ gap:22px; } .nav-links a{ font-size:0.9rem; } }
