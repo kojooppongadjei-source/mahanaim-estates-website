@@ -511,6 +511,8 @@ section{ position:relative; }
 .lender-photo{ width:200px; height:200px; border-radius:50%; object-fit:cover; border:1px solid var(--navy); padding:6px; background:var(--white); }
 .lender-actions{ display:flex; flex-direction:column; gap:12px; width:100%; }
 .lender-actions .btn{ justify-content:center; text-align:center; width:100%; }
+.lender-referral{ font-size:0.85rem; line-height:1.5; color:var(--stone); text-align:center; margin:-8px 0 0; }
+.lender-referral strong{ color:var(--navy); }
 .lender-body .kicker{ display:block; font-size:0.78rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--orange); font-weight:600; margin-bottom:8px; }
 .lender-body h2{ font-size:clamp(1.9rem,3vw,2.4rem); line-height:1.1; }
 .lender-role{ color:var(--stone); font-weight:500; margin:6px 0 22px; }
