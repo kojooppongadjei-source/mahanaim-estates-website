@@ -278,7 +278,7 @@ section{ position:relative; }
   display:grid; grid-template-columns:0.85fr 1.15fr; gap:clamp(32px,5vw,72px); align-items:start;
 }
 .about-photo{ position:sticky; top:110px; }
-.about-photo img{ border:1px solid var(--navy); padding:12px; }
+.about-photo img{ border:1px solid var(--navy); padding:12px; width:100%; height:auto; }
 .about-copy p{ margin-bottom:20px; font-size:1.05rem; color:#3B3A4F; }
 .about-copy p:first-of-type::first-letter{
   font-family:var(--serif); font-size:3.2rem; float:left; line-height:0.85; padding-right:10px; padding-top:6px; color:var(--navy);
